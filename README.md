@@ -1,4 +1,6 @@
-# 《寫程式職涯手冊》繁體中文譯本（The Coding Career Handbook — Traditional Chinese Translation）
+# 《寫程式職涯手冊》繁體中文譯本｜The Coding Career Handbook 中文版
+
+這是 Shawn「swyx」Wang《The Coding Career Handbook》的**繁體中文翻譯**，也是目前公開的中文版譯本，逐章翻譯、逐章發布。原書談工程師職涯中「不是寫程式」的那一部分：找工作、邊學邊分享（Learn in Public）、職涯策略、談薪、寫作與分享。想看 Learn in Public 中文版，可以直接從[第 9 章〈邊學邊分享〉](learn-in-public.md)開始；想先了解全書主張，請讀[前言〈說點真心話〉](preface.md)。
 
 ## 關於本譯本
 
@@ -66,3 +68,17 @@
 術語約定：developer 一律譯「工程師」（Ying-Chieh 2026-12-13 指定）。
 術語約定：coding 譯「寫程式」或「寫code」，不用「程式」單獨對應（Ying-Chieh 2026-12-13 指定）；書名《寫程式職涯手冊》。
 術語修正：Inbound Marketing 第一次出現加白話說明（Ying-Chieh 2026-12-14 更正，取代「內容行銷」）。
+
+## 常見問題
+
+### The Coding Career Handbook 有中文版嗎？
+
+原書沒有官方中文版。本 repo 是非官方的繁體中文協作翻譯，依原書 CC BY 4.0 授權發布，逐章更新中。
+
+### Learn in Public 中文怎麼說？
+
+本譯本譯為「邊學邊分享」：一邊學習，一邊公開分享學習過程與學習足跡（learning exhaust）。完整譯文見[第 9 章](learn-in-public.md)。
+
+### 這本書適合誰讀？
+
+適合程式新手、準備找第一份工程師工作的人，以及想從初階走向資深、思考職涯策略與個人影響力的工程師。

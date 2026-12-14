@@ -1,3 +1,9 @@
+---
+title: "邊學邊分享（Learn in Public）中文版｜寫程式職涯手冊第 9 章"
+description: "Learn in Public 繁體中文翻譯：邊學邊分享、學習足跡、暗物質工程師，swyx《寫程式職涯手冊》第 9 章。"
+permalink: /learn-in-public/
+---
+
 # 第 9 章　邊學邊分享（Learn in Public）
 
 > 譯者註：本文譯自 Shawn「swyx」Wang《The Coding Career Handbook》第 9 章，原文來源：[learninpublic.org](https://learninpublic.org/chapters/principles-learn-in-public.html)。作者文字以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。本譯文為 Ying-Chieh 與 Muse 協作翻譯的改作（adaptation），非原作者官方譯本。文中連結保留原文連結；章節互引保留章號。

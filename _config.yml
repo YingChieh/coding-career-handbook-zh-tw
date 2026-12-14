@@ -1,0 +1,18 @@
+title: 《寫程式職涯手冊》繁體中文譯本
+description: Shawn「swyx」Wang《The Coding Career Handbook》繁體中文翻譯，逐章發布。包含 Learn in Public（邊學邊分享）中文版。
+lang: zh-TW
+url: "https://yingchieh.github.io"
+baseurl: "/coding-career-handbook-zh-tw"
+author: Ying-Chieh Chen
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      lang: zh-TW
+exclude:
+  - README.md
+  - LICENSE

@@ -1,3 +1,9 @@
+---
+title: "前言：說點真心話｜寫程式職涯手冊"
+description: "《The Coding Career Handbook》前言繁體中文翻譯：寫程式永遠是寫程式的職涯裡最簡單的部分。"
+permalink: /preface/
+---
+
 # 前言：說點真心話（Preface: Real Talk）
 
 > 譯者註：本文譯自 Shawn「swyx」Wang《The Coding Career Handbook》，原文來源：[learninpublic.org](https://learninpublic.org/chapters/preface.html)。作者文字以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。本譯文為 Ying-Chieh 與 Muse 協作翻譯的改作（adaptation），非原作者官方譯本。

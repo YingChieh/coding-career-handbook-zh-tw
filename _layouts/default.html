@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="alternate" hreflang="zh-TW" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="en" href="https://learninpublic.org/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "寫程式職涯手冊",
+  "alternateName": "The Coding Career Handbook — Traditional Chinese Translation",
+  "inLanguage": "zh-TW",
+  "author": { "@type": "Person", "name": "Shawn Wang", "alternateName": "swyx" },
+  "translator": { "@type": "Person", "name": "Ying-Chieh Chen" },
+  "isTranslationOf": {
+    "@type": "Book",
+    "name": "The Coding Career Handbook",
+    "inLanguage": "en",
+    "url": "https://learninpublic.org/"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "{{ '/' | absolute_url }}"
+}
+</script>
+<style>
+body{font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.8;max-width:44em;margin:0 auto;padding:1.5em 1.2em;color:#1a1a1a}
+a{color:#0b5cad} nav{margin-bottom:2em;font-size:.95em} footer{margin-top:3em;font-size:.85em;color:#666;border-top:1px solid #ddd;padding-top:1em}
+blockquote{border-left:3px solid #ccc;margin-left:0;padding-left:1em;color:#444}
+table{border-collapse:collapse} td,th{border:1px solid #ddd;padding:.3em .6em}
+</style>
+</head>
+<body>
+<nav><a href="{{ '/' | relative_url }}">《寫程式職涯手冊》繁體中文譯本</a>｜<a href="{{ '/preface/' | relative_url }}">前言</a>｜<a href="{{ '/learn-in-public/' | relative_url }}">邊學邊分享</a>｜<a href="https://github.com/YingChieh/coding-career-handbook-zh-tw">GitHub</a></nav>
+<main>{{ content }}</main>
+<footer>原作者 Shawn「swyx」Wang，原文 <a href="https://learninpublic.org/">learninpublic.org</a>，作者文字以 CC BY 4.0 授權。本站為 Ying-Chieh 與 Muse 協作翻譯的非官方譯本。</footer>
+</body>
+</html>
