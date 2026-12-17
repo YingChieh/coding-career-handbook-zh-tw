@@ -11,6 +11,7 @@ permalink: /
 ## 已發布章節
 
 - [前言：說點真心話（Preface: Real Talk）]({{ '/preface/' | relative_url }})
+- [第 1 章　第一部：你的寫程式職涯（Part I: Your Coding Career）]({{ '/chapter-01/' | relative_url }})
 - [第 9 章　邊學邊分享（Learn in Public）]({{ '/learn-in-public/' | relative_url }})
 
 ## 關於本譯本
