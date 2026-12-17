@@ -15,9 +15,10 @@ permalink: /chapter-01/
 > - **職缺變少**：美國軟體開發職缺在 Indeed 的指數從 2022 年 2 月高峰（233.8，2020 年 2 月＝100）跌到 2025 年 5 月低點（61.1），跌幅約 74%；德國的指數到 2026 年 10 月約 47.7，只剩疫情前約一半，接近新低。不過職缺大跌有一部分在 ChatGPT 問世前就開始了，原因是升息與疫情期間過度招募的修正，不能全歸因於 AI。
 > - **裁員很多**：2025 年科技業裁員 122,606 人（Layoffs.fyi，278 家公司），2026 年到 9 月已超過這個數字。企業在裁員理由中提及 AI 的，2025 年有 54,836 人（約占全部裁員 4.5%），2026 年占比升到約五分之一。
 > - **初階衝擊最大**：大型科技公司的新畢業生／初階招募比 2019 年少約 65%，早期新創少約 76%（SignalFire 2026 報告）；22–25 歲在 AI 暴露程度高的工作中，就業比趨勢低約 19%（Stanford 研究，主要來自少招人、不是裁人）。
+> - **台灣的情況**：104 人力銀行《2026 科技業人才報告書》顯示，軟體及網路業每月徵才從 2024 年下半年高峰約 8 萬人降到 2026 年初約 6.3 萬人，軟體／工程類工作機會年減 5%，每月仍徵才約 2.5 萬人、是科技業需求最大的職類；同時軟體網路業約三分之一的工作機會已是 AI 相關職務。也就是說台灣不是沒缺，而是企業從全面擴編轉向針對關鍵技術與 AI 技能徵才，半導體業徵才反而年增 23%。
 > - **但不是職業消失**：工程師總就業人數並未崩盤，美國勞工統計局仍預測軟體工程師職位成長；2026 年職缺有回升，主要集中在資深與 AI 相關職位。準確的說法是：入門變難，需求往資深和 AI 技能移動。
 >
-> 資料來源：[Indeed 職缺指數與初階招募分析](https://host0.ai/blog/junior-developer-jobs-ai)、[Layoffs.fyi 與 SignalFire 2026 報告整理](https://blog.codewithbotina.com/en/posts/what-is-really-killing-the-software-industry)、[Challenger AI 裁員統計](https://robonito.com/blog/post/will-ai-replace-software-engineers/)
+> 資料來源：[104 人力銀行《2026 科技業人才報告書》新聞稿](https://corp.104.com.tw/archive/storage/news/filename_1631.pdf)、[Indeed 職缺指數與初階招募分析](https://host0.ai/blog/junior-developer-jobs-ai)、[Layoffs.fyi 與 SignalFire 2026 報告整理](https://blog.codewithbotina.com/en/posts/what-is-really-killing-the-software-industry)、[Challenger AI 裁員統計](https://robonito.com/blog/post/will-ai-replace-software-engineers/)
 
 教人如何寫程式的資源很多，從入門到進階都有；但談到其他的一切，資源就少得可憐。這本書就是為了補上這塊空缺而寫的。我會分享原則、策略與實用技巧，帶你走過寫程式職涯初期的五個階段：
 
