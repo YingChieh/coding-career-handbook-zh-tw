@@ -18,7 +18,7 @@
 | 前言 | Preface: Real Talk | 已發佈（[preface.md](preface.md)） |
 | 1 | Part I: Your Coding Career | ✅ [第一部：你的寫程式職涯](chapter-01.md)（[網站版](https://yingchieh.github.io/coding-career-handbook-zh-tw/chapter-01/)） |
 | 2 | Code Newbies | ✅ [寫程式新手](chapter-02.md)（[網站版](https://yingchieh.github.io/coding-career-handbook-zh-tw/chapter-02/)） |
-| 3 | The (First) Job Hunt | 未開始 |
+| 3 | The (First) Job Hunt | ✅ [（第一次）求職](chapter-03.md)（[網站版](https://yingchieh.github.io/coding-career-handbook-zh-tw/chapter-03/)） |
 | 4 | Junior Developer | 未開始 |
 | 5 | From Junior to Senior | 未開始 |
 | 6 | Senior Developer | 未開始 |
