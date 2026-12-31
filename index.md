@@ -14,6 +14,7 @@ permalink: /
 - [第 1 章　第一部：你的寫程式職涯（Part I: Your Coding Career）]({{ '/chapter-01/' | relative_url }})
 - [第 2 章　寫程式新手（Code Newbies）]({{ '/chapter-02/' | relative_url }})
 - [第 3 章　（第一次）求職（The (First) Job Hunt）]({{ '/chapter-03/' | relative_url }})
+- [第 4 章　初階工程師（Junior Developer）]({{ '/chapter-04/' | relative_url }})
 - [第 9 章　邊學邊分享（Learn in Public）]({{ '/learn-in-public/' | relative_url }})
 
 ## 關於本譯本
