@@ -124,6 +124,6 @@ permalink: /chapter-01/
 - 寫程式新手（Code Newbies）（[第 2 章]({{ '/chapter-02/' | relative_url }})）
 - 求職（Job Hunt）（[第 3 章]({{ '/chapter-03/' | relative_url }})）
 - 初階工程師（Junior Dev）（[第 4 章]({{ '/chapter-04/' | relative_url }})）
-- 從初階邁向資深（Junior to Senior）（[第 5 章](https://learninpublic.org/chapters/careers-junior-to-senior.html)）
+- 從初階邁向資深（Junior to Senior）（[第 5 章]({{ '/chapter-05/' | relative_url }})）
 - 資深工程師（Senior Dev）（[第 6 章](https://learninpublic.org/chapters/careers-senior-dev.html)）
 - 走出你的寫程式職涯（Beyond your Coding Career）（[第 7 章](https://learninpublic.org/chapters/careers-beyond-coding.html)）
